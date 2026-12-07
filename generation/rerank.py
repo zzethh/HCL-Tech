@@ -4,7 +4,7 @@
     ctx = builder.build(question, candidates, route)           # candidates: team standard chunk dicts
     ctx.evidence, ctx.best_score
 
-Steps (each switchable through Settings / env, chosen by the Stage 3 measurements):
+Steps (each switchable through Settings / env; defaults chosen by evaluation/compare_rerankers.py):
   1. evidence expansion: identifiers found in the top log / doc / image / test candidates (UPPER_SNAKE settings,
      CamelCase classes, dotted names, file paths) drive one extra lookup, so a log that says "UrlsMixin" pulls in
      UrlsMixin.py even though the question never named it

@@ -1,4 +1,4 @@
-"""Stage 3 experiment: compare re-ranking / context strategies on the same retrieval candidates."""
+"""Compare re-ranking and context strategies on the same retrieval candidates (results in evaluation/runs/s3_rerank_comparison)."""
 import json
 import os
 import statistics

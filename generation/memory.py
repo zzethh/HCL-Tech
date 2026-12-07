@@ -5,7 +5,7 @@ Tables (prefixed so they never clash with the team's user tables; user_id is tex
   memory_messages       every turn: question, answer, the router's rewritten query, citations, key identifiers
   memory_facts          long-term notes or decisions tied to a repository ("we treat PLUGIN_TESTING_SETUP as the gate")
 
-How it is used (window + summary + facts, chosen in Stage 0):
+How it is used (recent window + rolling summary + facts):
   * the last CODESENSE_MEMORY_WINDOW turns go to the router (CONTEXTUAL rewrite) and to the generator
   * older turns are folded into a rolling summary so the prompt stays bounded
   * identifiers from earlier answers become extra lookup terms for evidence expansion (follow-ups like
