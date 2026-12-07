@@ -15,6 +15,7 @@ psycopg[binary]>=3.1
 fastapi>=0.110
 uvicorn>=0.29
 matplotlib>=3.8
+streamlit>=1.40
 # needed to run the team's parsers inside mock_upstream
 defusedxml>=0.7
 pymupdf>=1.24
