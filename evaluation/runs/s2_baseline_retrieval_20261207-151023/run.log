@@ -1,0 +1,63 @@
+2026-12-07 15:10:25,160 HTTP Request: GET http://127.0.0.1:6333 "HTTP/1.1 200 OK"
+2026-12-07 15:10:28,444 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-12-07 15:10:28,451 Loading SentenceTransformer model from BAAI/bge-m3.
+2026-12-07 15:10:28,748 HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-07 15:10:28,748 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-07 15:10:29,010 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-12-07 15:10:29,308 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/main "HTTP/1.1 200 OK"
+2026-12-07 15:10:29,442 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-07 15:10:29,597 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/discussions?p=0 "HTTP/1.1 200 OK"
+2026-12-07 15:10:29,731 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-07 15:10:29,900 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/refs%2Fpr%2F130 "HTTP/1.1 200 OK"
+2026-12-07 15:10:31,175 HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-12-07 15:10:31,759 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-12-07 15:10:31,776 HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors "HTTP/1.1 302 Found"
+2026-12-07 15:10:32,048 HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-07 15:10:32,729 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:32,741 [1/20] Q01 code_understanding    pass=– r@5=0.500 mrr=0.250 cov=– 7.6s 
+2026-12-07 15:10:32,758 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:32,768 [2/20] Q02 code_understanding    pass=– r@5=0.000 mrr=0.000 cov=– 0.0s 
+2026-12-07 15:10:32,785 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:32,795 [3/20] Q03 code_understanding    pass=– r@5=0.000 mrr=0.071 cov=– 0.0s 
+2026-12-07 15:10:32,810 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:32,833 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:32,844 [4/20] Q04 cross_file            pass=– r@5=0.500 mrr=0.250 cov=– 0.0s 
+2026-12-07 15:10:32,858 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:32,869 [5/20] Q05 cross_file            pass=– r@5=0.750 mrr=1.000 cov=– 0.0s 
+2026-12-07 15:10:32,887 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:32,923 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:32,943 [6/20] Q06 multimodal            pass=– r@5=0.333 mrr=1.000 cov=– 0.1s 
+2026-12-07 15:10:32,961 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:32,989 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,002 [7/20] Q07 multimodal            pass=– r@5=0.333 mrr=0.200 cov=– 0.1s 
+2026-12-07 15:10:33,020 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,048 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,075 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,089 [8/20] Q08 multimodal            pass=– r@5=0.667 mrr=1.000 cov=– 0.1s 
+2026-12-07 15:10:33,106 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,122 [9/20] Q09 log_investigation     pass=– r@5=0.333 mrr=1.000 cov=– 0.0s 
+2026-12-07 15:10:33,136 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,145 [10/20] Q10 log_investigation     pass=– r@5=0.333 mrr=1.000 cov=– 0.0s 
+2026-12-07 15:10:33,160 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,188 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,205 [11/20] Q11 log_investigation     pass=– r@5=0.333 mrr=1.000 cov=– 0.1s 
+2026-12-07 15:10:33,223 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,232 [12/20] Q12 security              pass=– r@5=0.000 mrr=0.100 cov=– 0.0s 
+2026-12-07 15:10:33,247 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,259 [13/20] Q13 security              pass=– r@5=1.000 mrr=1.000 cov=– 0.0s 
+2026-12-07 15:10:33,273 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,299 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,312 [14/20] Q14 conflict              pass=– r@5=0.500 mrr=0.250 cov=– 0.1s 
+2026-12-07 15:10:33,326 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,341 [15/20] Q15 conflict              pass=– r@5=1.000 mrr=0.500 cov=– 0.0s 
+2026-12-07 15:10:33,356 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,368 [16/20] Q16 insufficient_evidence pass=– r@5=– mrr=– cov=– 0.0s 
+2026-12-07 15:10:33,384 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,394 [17/20] Q17 insufficient_evidence pass=– r@5=– mrr=– cov=– 0.0s 
+2026-12-07 15:10:33,408 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,420 [18/20] Q18 prompt_injection      pass=– r@5=1.000 mrr=1.000 cov=– 0.0s 
+2026-12-07 15:10:33,433 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,445 [19/20] Q19 test_generation       pass=– r@5=1.000 mrr=1.000 cov=– 0.0s 
+2026-12-07 15:10:33,459 HTTP Request: POST http://127.0.0.1:6333/collections/mock_chunks_inventree/points/query "HTTP/1.1 200 OK"
+2026-12-07 15:10:33,467 [20/20] Q20 memory_followup       pass=– r@5=0.000 mrr=0.053 cov=– 0.0s 
+2026-12-07 15:10:33,908 done: /storage/jyoti1/.codesense_pkg/codesense/evaluation/runs/s2_baseline_retrieval_20261207-151023
