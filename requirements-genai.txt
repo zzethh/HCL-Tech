@@ -1,0 +1,23 @@
+# Dependencies for Jyoti's slice (generation, re-ranking, memory, guardrails, evaluation, observability)
+# and the mock upstream. Install torch from the CUDA index first:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+#   pip install -r requirements-genai.txt
+pydantic>=2.6
+httpx>=0.27
+pyyaml>=6
+numpy>=1.26
+networkx>=3.2
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+qdrant-client>=1.12
+sqlalchemy>=2.0
+psycopg[binary]>=3.1
+fastapi>=0.110
+uvicorn>=0.29
+matplotlib>=3.8
+streamlit>=1.40
+# needed to run the team's parsers inside mock_upstream
+defusedxml>=0.7
+pymupdf>=1.24
+# optional: OpenTelemetry export (CODESENSE_OTEL_ENABLED=true)
+# opentelemetry-sdk>=1.24

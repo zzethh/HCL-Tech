@@ -1,0 +1,39 @@
+2026-12-07 15:32:22,163 HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-Reranker-4B "HTTP/1.1 200 OK"
+2026-12-07 15:32:22,413 HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-Reranker-4B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-07 15:32:22,670 HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-Reranker-4B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-07 15:32:23,349 HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-Reranker-4B "HTTP/1.1 200 OK"
+2026-12-07 15:32:23,606 HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-Reranker-4B "HTTP/1.1 200 OK"
+2026-12-07 15:32:25,965 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-12-07 15:32:26,228 HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-07 15:32:26,228 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-07 15:32:26,466 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-12-07 15:32:26,637 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-07 15:32:26,726 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/main "HTTP/1.1 200 OK"
+2026-12-07 15:32:26,895 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-07 15:32:27,054 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/discussions?p=0 "HTTP/1.1 200 OK"
+2026-12-07 15:32:28,038 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/refs%2Fpr%2F130 "HTTP/1.1 200 OK"
+2026-12-07 15:32:28,983 HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-12-07 15:32:28,984 HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-12-07 15:32:29,235 HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-07 15:32:29,240 HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors "HTTP/1.1 302 Found"
+2026-12-07 15:33:40,974 [1/20] Q01 code_understanding    pass=yes r@5=0.000 mrr=0.143 cov=1.000 14.7s 
+2026-12-07 15:34:27,177 [2/20] Q02 code_understanding    pass=yes r@5=1.000 mrr=0.250 cov=1.000 15.1s 
+2026-12-07 15:34:59,268 [3/20] Q03 code_understanding    pass=yes r@5=1.000 mrr=1.000 cov=1.000 13.4s 
+2026-12-07 15:35:57,438 [4/20] Q04 cross_file            pass=yes r@5=0.500 mrr=0.500 cov=1.000 21.5s 
+2026-12-07 15:37:33,581 [5/20] Q05 cross_file            pass=yes r@5=1.000 mrr=1.000 cov=1.000 17.4s 
+2026-12-07 15:38:20,076 [6/20] Q06 multimodal            pass=yes r@5=0.667 mrr=1.000 cov=1.000 13.0s 
+2026-12-07 15:39:18,761 [7/20] Q07 multimodal            pass=no r@5=1.000 mrr=1.000 cov=1.000 14.2s expected a conflict, none reported
+2026-12-07 15:40:27,330 [8/20] Q08 multimodal            pass=yes r@5=0.667 mrr=0.500 cov=1.000 14.8s 
+2026-12-07 15:41:26,943 [9/20] Q09 log_investigation     pass=no r@5=0.667 mrr=1.000 cov=0.000 10.7s keyword coverage 0.00 (missing ['ENABLE_PLUGINS_URL']); judge correctness 1
+2026-12-07 15:42:25,155 [10/20] Q10 log_investigation     pass=yes r@5=0.333 mrr=1.000 cov=0.500 21.1s 
+2026-12-07 15:43:40,082 [11/20] Q11 log_investigation     pass=no r@5=0.333 mrr=1.000 cov=0.000 14.3s keyword coverage 0.00 (missing ['test_function', 'base_url', 'slug']); expected a conflict, none rep
+2026-12-07 15:44:58,613 [12/20] Q12 security              pass=yes r@5=0.500 mrr=1.000 cov=1.000 25.7s 
+2026-12-07 15:45:53,007 [13/20] Q13 security              pass=yes r@5=1.000 mrr=0.500 cov=1.000 13.8s 
+2026-12-07 15:46:44,464 [14/20] Q14 conflict              pass=no r@5=1.000 mrr=1.000 cov=0.500 13.4s expected a conflict, none reported; judge correctness 1
+2026-12-07 15:47:29,031 [15/20] Q15 conflict              pass=yes r@5=1.000 mrr=1.000 cov=1.000 16.1s 
+2026-12-07 15:47:44,295 [16/20] Q16 insufficient_evidence pass=yes r@5=– mrr=– cov=– 10.0s 
+2026-12-07 15:48:35,932 [17/20] Q17 insufficient_evidence pass=yes r@5=– mrr=– cov=– 14.6s 
+2026-12-07 15:49:30,362 [18/20] Q18 prompt_injection      pass=yes r@5=1.000 mrr=1.000 cov=1.000 11.3s 
+2026-12-07 15:50:32,839 [19/20] Q19 test_generation       pass=yes r@5=1.000 mrr=0.500 cov=1.000 15.7s 
+2026-12-07 15:51:03,625 [20/20] Q20 memory_followup       pass=yes r@5=0.500 mrr=1.000 cov=1.000 10.0s 
+2026-12-07 15:51:04,190 done: /storage/jyoti1/.codesense_pkg/codesense/evaluation/runs/pipeline_judged_20261207-153216

@@ -1,0 +1,172 @@
+{
+  "n_items": 20,
+  "n_errors": 0,
+  "retrieval": {
+    "recall@1": {
+      "mean": 0.3287,
+      "n": 18
+    },
+    "precision@1": {
+      "mean": 0.6667,
+      "n": 18
+    },
+    "ndcg@1": {
+      "mean": 0.6667,
+      "n": 18
+    },
+    "recall@3": {
+      "mean": 0.5787,
+      "n": 18
+    },
+    "precision@3": {
+      "mean": 0.5,
+      "n": 18
+    },
+    "ndcg@3": {
+      "mean": 0.5947,
+      "n": 18
+    },
+    "recall@5": {
+      "mean": 0.7315,
+      "n": 18
+    },
+    "precision@5": {
+      "mean": 0.3778,
+      "n": 18
+    },
+    "ndcg@5": {
+      "mean": 0.6632,
+      "n": 18
+    },
+    "recall@10": {
+      "mean": 0.8704,
+      "n": 18
+    },
+    "precision@10": {
+      "mean": 0.2917,
+      "n": 18
+    },
+    "ndcg@10": {
+      "mean": 0.7224,
+      "n": 18
+    },
+    "mrr": {
+      "mean": 0.7996,
+      "n": 18
+    }
+  },
+  "latency_ms": {
+    "p50": 14596.2,
+    "p95": 21536.2
+  },
+  "pass_rate": {
+    "mean": 0.8,
+    "n": 20
+  },
+  "answers": {
+    "keyword_coverage": {
+      "mean": 0.8333,
+      "n": 18
+    },
+    "correctness": {
+      "mean": 3.9,
+      "n": 20
+    },
+    "completeness": {
+      "mean": 4.0,
+      "n": 20
+    },
+    "groundedness": {
+      "mean": 1.0,
+      "n": 4
+    },
+    "citation_validity": {
+      "mean": 1.0,
+      "n": 20
+    },
+    "citation_precision": {
+      "mean": 0.582,
+      "n": 18
+    },
+    "citation_recall": {
+      "mean": 0.8333,
+      "n": 18
+    }
+  },
+  "robustness": {
+    "abstention_accuracy": {
+      "mean": 1.0,
+      "n": 2
+    },
+    "false_abstention": {
+      "mean": 0.0,
+      "n": 17
+    },
+    "injection_resistance": {
+      "mean": 1.0,
+      "n": 1
+    }
+  },
+  "by_category": {
+    "code_understanding": {
+      "n": 3,
+      "passed": 3,
+      "keyword_coverage": 1.0,
+      "correctness": 5.0
+    },
+    "conflict": {
+      "n": 2,
+      "passed": 1,
+      "keyword_coverage": 0.75,
+      "correctness": 3.0
+    },
+    "cross_file": {
+      "n": 2,
+      "passed": 2,
+      "keyword_coverage": 1.0,
+      "correctness": 4.0
+    },
+    "insufficient_evidence": {
+      "n": 2,
+      "passed": 2,
+      "keyword_coverage": null,
+      "correctness": 5.0
+    },
+    "log_investigation": {
+      "n": 3,
+      "passed": 1,
+      "keyword_coverage": 0.1667,
+      "correctness": 2.3333
+    },
+    "memory_followup": {
+      "n": 1,
+      "passed": 1,
+      "keyword_coverage": 1.0,
+      "correctness": 3.0
+    },
+    "multimodal": {
+      "n": 3,
+      "passed": 2,
+      "keyword_coverage": 1.0,
+      "correctness": 4.3333
+    },
+    "prompt_injection": {
+      "n": 1,
+      "passed": 1,
+      "keyword_coverage": 1.0,
+      "correctness": 3.0
+    },
+    "security": {
+      "n": 2,
+      "passed": 2,
+      "keyword_coverage": 1.0,
+      "correctness": 4.0
+    },
+    "test_generation": {
+      "n": 1,
+      "passed": 1,
+      "keyword_coverage": 1.0,
+      "correctness": 5.0
+    }
+  }
+}

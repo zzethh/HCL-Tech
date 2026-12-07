@@ -1,0 +1,30 @@
+2026-12-05 10:11:58,902 INFO inventree InvenTree server starting (version 1.3.0 dev, commit 1cfb5b6)
+2026-12-05 10:12:00,114 INFO inventree plugin.registry Loading plugins
+2026-12-05 10:12:00,733 INFO inventree plugin.registry Collected 31 plugins
+2026-12-05 10:12:01,402 INFO inventree plugin.registry Plugin 'suppliercart' activated (mixins: settings, urls)
+2026-12-05 10:12:01,516 INFO inventree plugin.registry Activated 18 plugins
+2026-12-05 10:12:01,880 INFO inventree plugin.registry Plugin registry ready
+2026-12-05 10:14:33,219 WARNING django.request Not Found: /plugin/suppliercart/transfercart/12/
+2026-12-05 10:14:33,220 INFO django.server "GET /plugin/suppliercart/transfercart/12/ HTTP/1.1" 302 0
+2026-12-05 10:14:33,251 INFO django.server "GET /web HTTP/1.1" 200 4821
+2026-12-05 10:15:02,647 WARNING django.request Not Found: /plugin/suppliercart/transfercart/13/
+2026-12-05 10:15:02,648 INFO django.server "GET /plugin/suppliercart/transfercart/13/ HTTP/1.1" 302 0
+2026-12-05 10:31:10,004 INFO inventree settings Global setting 'ENABLE_PLUGINS_URL' changed from False to True by user 'admin'
+2026-12-05 10:31:10,118 INFO inventree plugin.registry Reloading plugins (full_reload=False)
+2026-12-05 10:31:10,902 INFO inventree plugin.registry Collected 31 plugins
+2026-12-05 11:02:44,551 INFO inventree plugin.registry Reloading plugins (full_reload=True)
+2026-12-05 11:02:45,013 ERROR inventree plugin.registry [discovery] Exception during plugin discovery
+Traceback (most recent call last):
+  File "/home/inventree/src/backend/InvenTree/plugin/_internal/registry.py", line 810, in collect_plugins
+    plugin = entry.load()
+  File "/usr/lib/python3.11/importlib/metadata/__init__.py", line 205, in load
+    module = import_module(match.group('module'))
+  File "/home/inventree/codesense_mock/plugins/supplier_cart.py", line 11, in <module>
+    class SupplierCartPlugin(UrlsMixin, InvenTreePlugin):
+  File "/home/inventree/codesense_mock/plugins/supplier_cart.py", line 25, in SupplierCartPlugin
+    re_path(r'transfercart/(?P<pk>\d+)/', self.transfer_cart, name='transfer-cart'),
+NameError: name 'self' is not defined
+2026-12-05 11:02:45,377 INFO inventree plugin.registry Collected 30 plugins
+2026-12-05 11:02:46,021 INFO inventree plugin.registry Registering UrlsMixin Plugin
+2026-12-05 11:02:46,240 INFO inventree plugin.registry Plugin registry ready
+2026-12-05 11:03:20,712 WARNING django.request Not Found: /plugin/suppliercart/transfercart/12/
