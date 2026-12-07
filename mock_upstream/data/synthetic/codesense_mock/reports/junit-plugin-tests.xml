@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC test report for CodeSense evaluation (shape of a Django test runner JUnit export). -->
+<testsuites name="inventree-plugin-tests" tests="6" failures="1" errors="0" skipped="0" time="14.62">
+  <testsuite name="plugin.base.integration.test_mixins.UrlsMixinTest" tests="2" failures="1" errors="0" skipped="0" time="2.31">
+    <testcase classname="plugin.base.integration.test_mixins.UrlsMixinTest" name="test_base" time="0.44"/>
+    <testcase classname="plugin.base.integration.test_mixins.UrlsMixinTest" name="test_function" time="1.87">
+      <failure type="AssertionError" message="'plugin/urlscls/' != 'plugin/urls-cls/'">Traceback (most recent call last):
+  File "/home/inventree/src/backend/InvenTree/plugin/base/integration/test_mixins.py", line 113, in test_function
+    self.assertEqual(self.mixin.base_url, target_url)
+AssertionError: 'plugin/urlscls/' != 'plugin/urls-cls/'
+- plugin/urlscls/
++ plugin/urls-cls/
+?            +
+</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="plugin.test_fault_isolation.FaultIsolationTests" tests="2" failures="0" errors="0" skipped="0" time="6.05">
+    <testcase classname="plugin.test_fault_isolation.FaultIsolationTests" name="test_urls_mixin" time="3.11"/>
+    <testcase classname="plugin.test_fault_isolation.FaultIsolationTests" name="test_settings_mixin" time="2.94"/>
+  </testsuite>
+  <testsuite name="plugin.builtin.integration.test_core_wellknown.WellKnownTests" tests="2" failures="0" errors="0" skipped="0" time="6.26">
+    <testcase classname="plugin.builtin.integration.test_core_wellknown.WellKnownTests" name="test_well_known_urls" time="3.40"/>
+    <testcase classname="plugin.builtin.integration.test_core_wellknown.WellKnownTests" name="test_well_known_index" time="2.86"/>
+  </testsuite>
+</testsuites>
